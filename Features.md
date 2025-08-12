@@ -1,4 +1,0 @@
-- Add expenses with descriptions and amounts  
-- View list of all expenses  
-- Calculate total expenses  
-- Simple and intuitive command-line interface
