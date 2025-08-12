@@ -11,8 +11,8 @@ It lets you add, view, and calculate your spending through an interactive menu.
  ****Installation****
 
 1. Clone the repo:  
-   ```bash
-   git clone https://github.com/muppalla-supraja22/expense-tracker-java.git
+   
+     git clone https://github.com/muppalla-supraja22/expense-tracker-java.git
 
 2. Compile the source code:
 
